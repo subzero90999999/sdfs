@@ -1,0 +1,8 @@
+@import 'tailwindcss';
+
+.container {
+  @apply max-w-270 mx-auto;
+}
+body{
+  @apply bg-[#000000] text-white;
+}
